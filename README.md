@@ -20,15 +20,6 @@ A Flutter mobile application designed to provide intelligent traffic awareness. 
 - **🗺️ Live Map Overlays**: Uses lutter_map to draw precise polyline overlays directly on the map for clear visual awareness.
 - **🛣️ Alternative Routes**: Visually suggests ways around congestion without forcing you into a strict navigation mode.
 
-## 📸 Screenshots
-
-*(Replace these placeholders with actual screenshots of your app)*
-<div align="center">
-  <img src="https://via.placeholder.com/250x500.png?text=Map+Radar+View" width="250" />
-  <img src="https://via.placeholder.com/250x500.png?text=Traffic+Incidents" width="250" />
-  <img src="https://via.placeholder.com/250x500.png?text=Route+Overview" width="250" />
-</div>
-
 ## 🛠 Tech Stack
 
 - **Framework**: [Flutter](https://flutter.dev/) (Cross-platform)
